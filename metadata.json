@@ -1,0 +1,6 @@
+{
+  "name": "Lumen Drift",
+  "description": "An endless gravity-driven Three.js particle tunnel with motion-blurred glowing walls and reactive ambient music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
